@@ -1,0 +1,13 @@
+{
+  "name": "aceit",
+  "version": "1.0.0",
+  "description": "Browser-based trivia quiz app — TypeScript Foundations capstone project",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "serve": "npx serve ."
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}

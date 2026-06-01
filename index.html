@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AceIt</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>AceIt</h1>
+  </header>
+
+  <main>
+    <!-- Start screen -->
+    <section id="start-screen" class="screen card">
+      <h2>Ready to test your knowledge?</h2>
+      <div class="field">
+        <label for="difficulty">Difficulty</label>
+        <select id="difficulty">
+          <option value="any">Any</option>
+          <option value="easy">Easy</option>
+          <option value="medium">Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="amount">Questions</label>
+        <select id="amount">
+          <option value="5">5</option>
+          <option value="10" selected>10</option>
+          <option value="15">15</option>
+          <option value="20">20</option>
+        </select>
+      </div>
+      <button id="start-btn" class="btn-primary">Start Quiz</button>
+      <p id="start-high-score" class="high-score-display" hidden></p>
+    </section>
+
+    <!-- Loading screen -->
+    <section id="loading-screen" class="screen card" hidden>
+      <p class="loading">Fetching questions…</p>
+    </section>
+
+    <!-- Question screen -->
+    <section id="question-screen" class="screen card" hidden>
+      <div class="question-header">
+        <span id="progress" class="progress-text"></span>
+        <span id="category" class="badge"></span>
+      </div>
+      <p id="question-text" class="question-text"></p>
+      <div id="answers" class="answers-grid"></div>
+      <button id="next-btn" class="btn-primary" hidden>Next</button>
+    </section>
+
+    <!-- Result screen -->
+    <section id="result-screen" class="screen card" hidden>
+      <h2>Quiz Complete!</h2>
+      <p id="final-score" class="final-score"></p>
+      <span id="new-high-badge" class="badge badge--highlight" hidden>New High Score!</span>
+      <p id="high-score-result" class="high-score-display" hidden></p>
+      <button id="play-again-btn" class="btn-primary">Play Again</button>
+    </section>
+  </main>
+
+  <script type="module" src="dist/main.js"></script>
+</body>
+</html>
